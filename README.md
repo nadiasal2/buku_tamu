@@ -1,4 +1,4 @@
-<!-- 11.2 hasilnya hanya nama -->
+<!-- 11.2 hasilnya hanya nama
 <?php
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
  http_response_code(405);
@@ -21,7 +21,7 @@ $nama = trim($nama);
 </body>
 </html> 
 
-<!-- 11.4 tidak muncul apa" -->
+<!-- 11.4 tidak muncul apa" 
 <?php
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
  header("Allow: POST");
@@ -40,4 +40,4 @@ $nama = trim($nama);
 $email = trim($email);
 $pesan = trim($pesan);
 ?>
-
+ -->
