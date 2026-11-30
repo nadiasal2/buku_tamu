@@ -27,21 +27,18 @@ $pesan = trim($pesan);
     <title>Respons Buku Tamu</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 <main>
     <h1>Data berhasil diterima</h1>
 
     <p>Nama: <?= htmlspecialchars($nama, ENT_QUOTES | ENT_SUBSTITUTE, "UTF-8") ?></p>
-
     <p>Email: <?= htmlspecialchars($email, ENT_QUOTES | ENT_SUBSTITUTE, "UTF-8") ?></p>
-
     <h2>Pesan</h2>
-
     <p class="pesan"><?= htmlspecialchars($pesan, ENT_QUOTES | ENT_SUBSTITUTE, "UTF-8") ?></p>
-
     <p>Data hanya ditampilkan, tidak disimpan permanen.</p>
-
     <a href="index.php">Kembali ke form</a>
+
 </main>
 </body>
 </html>
